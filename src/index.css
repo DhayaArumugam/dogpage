@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+ 
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.hero-left-brush {
+  background: url('../images/left-brush.png') no-repeat;
+  background-size: cover;
+  z-index: 2;
+}
+
+.hero-right-brush {
+  background: url('../images/right-brush.png') no-repeat;
+  background-size: cover;
+  z-index: 2;
+}
+
+.hero-script {
+  font-family: 'Brush Script MT', cursive;
+}
+
