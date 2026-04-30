@@ -1,6 +1,6 @@
 import React from 'react'
 import logo from '../images/logo.png'
-import Symbol from '../images/symbol.png'
+import Symbol from '../images/Symbol.png'
 import call from '../images/call.png'
 import mail from '../images/mail.png'
 import locat from '../images/locat.png'
