@@ -66,7 +66,7 @@ export const AboutSection = () => {
 
             <div className="mt-9 grid grid-cols-1 gap-5 text-[#20214c] sm:grid-cols-2">
               <div className="flex items-center gap-3">
-                <span className="grid h-11 w-11 place-items-center rounded-full bg-[#2d327a] text-lg text-white"><i class="fa-solid fa-paw"></i>  </span>
+                <span className="grid h-11 w-11 place-items-center rounded-full bg-[#2d327a] text-lg text-white"><i className="fa-solid fa-paw"></i>  </span>
                 <div>
                   <p className="text-3xl font-bold leading-none">63K</p>
                   <p className="mt-1 text-sm text-slate-600">Made Happy Animal</p>
@@ -82,14 +82,14 @@ export const AboutSection = () => {
                 </div>
               </div>
               <div className="flex items-center gap-3">
-                <span className="grid h-11 w-11 place-items-center rounded-full bg-[#2d327a] text-lg text-white"><i class="fa-solid fa-hand-holding-dollar"></i></span>
+                <span className="grid h-11 w-11 place-items-center rounded-full bg-[#2d327a] text-lg text-white"><i className="fa-solid fa-hand-holding-dollar"></i></span>
                 <div>
                   <p className="text-3xl font-bold leading-none">100M+</p>
                   <p className="mt-1 text-sm text-slate-600">Donation Completed</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">
-                <span className="grid h-11 w-11 place-items-center rounded-full bg-[#2d327a] text-lg text-white"><i class="fa-solid fa-hand-holding-heart"></i></span>
+                <span className="grid h-11 w-11 place-items-center rounded-full bg-[#2d327a] text-lg text-white"><i className="fa-solid fa-hand-holding-heart"></i></span>
                 <div>
                   <p className="text-3xl font-bold leading-none">180+</p>
                   <p className="mt-1 text-sm text-slate-600">Successful Adoption</p>

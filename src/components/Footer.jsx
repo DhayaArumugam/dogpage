@@ -41,16 +41,16 @@ export const Footer = () => {
           
             <div className="flex gap-3">
               <a href="https://twitter.com" aria-label="Twitter" className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-amber-300 text-slate-900 transition hover:bg-amber-400">
-                <i class="fa-brands fa-twitter"></i>
+                <i className="fa-brands fa-twitter"></i>
               </a>
               <a href="https://facebook.com" aria-label="Facebook" className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-amber-300 text-slate-900 transition hover:bg-amber-400">
-                <i class="fa-brands fa-square-facebook"></i>
+                <i className="fa-brands fa-square-facebook"></i>
               </a>
               <a href="https://pinterest.com" aria-label="Pinterest" className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-amber-300 text-slate-900 transition hover:bg-amber-400">
                 <img src={Symbol} alt="Pinterest" className="h-5 w-5" />
               </a>
               <a href="https://instagram.com" aria-label="Instagram" className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-amber-300 text-slate-900 transition hover:bg-amber-400">
-                <i class="fa-brands fa-instagram"></i>
+                <i className="fa-brands fa-instagram"></i>
               </a>
             </div>
           </div>

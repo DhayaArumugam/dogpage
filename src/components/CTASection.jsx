@@ -4,9 +4,9 @@ import fly1 from '../images/fly1.png'
 import fly2 from '../images/fly2.png'
 export function CTASection() {
   return (
-    <section className=" relative bg-white py-20 px-6 text-[#20214c]">
-        <div className='flex justify-between mx-50 mb-12'>
-      <div className='w-full  max-w-6xl '>
+    <section className="relative overflow-hidden bg-white px-6 py-16 text-[#20214c] md:py-20">
+      <div className='mx-auto mb-12 grid w-full max-w-6xl gap-10 md:grid-cols-2 md:items-center'>
+        <div className='w-full'>
           <p className=" font-semibold uppercase tracking-[0.4em] text-[#ECC847] mb-4">
             Celebrity Acknowledgement
           </p>
@@ -17,13 +17,13 @@ export function CTASection() {
           <p className="mt-8 text-base leading-8 text-slate-600">
             We are acknowledged by well-known celebrities such as John Abraham, Armaan Malik, Shirley Setia, Amaal Malik, Vidhya Malvade, Shreyash Iyer, Jubin Nautiyal, Dhwani Bhanushali, Nikki Tamboli, and Ankita Lokhande, Sachin Gupta etc. whose words help us reach a wider audience and connect for the welfare of animals. We deeply respect their words and emotions towards furry tails.
           </p> 
+        </div>
+        <div className='w-full'>
+          <img src={youtube} alt="YouTube" className="mx-auto w-full max-w-xl rounded-2xl object-cover" />
+        </div>
       </div>
-      <div className='w-full   '>
-        <img src={youtube} alt="YouTube" className="mx-auto w-full h-90 " />
-      </div>
-      </div>
-        <span className="absolute left-0 top-30 "><img src={fly1} alt="offr" /></span>
-        <span className="absolute right-0  top-20 "><img src={fly2} alt="hear" /></span>
+      <span className="absolute left-0 top-20 hidden md:block"><img src={fly1} alt="offr" /></span>
+      <span className="absolute right-0 top-20 hidden md:block"><img src={fly2} alt="hear" /></span>
     </section>
   )
 }

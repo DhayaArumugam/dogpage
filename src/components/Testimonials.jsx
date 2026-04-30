@@ -56,9 +56,9 @@ export function Testimonials() {
         </div>
         
         <div className="grid relative gap-8 lg:grid-cols-2">
-          {testimonials.map((item) => (
+          {testimonials.map((item, index) => (
             <article
-              key={item.name + item.role}
+              key={index}
               className="rounded-[28px] bg-white p-8 shadow-[0_25px_80px_rgba(37,57,117,0.12)]"
             >    
               <p className="text-sm leading-7 text-slate-600">{item.text}</p>

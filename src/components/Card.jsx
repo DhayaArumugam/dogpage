@@ -5,11 +5,12 @@ import dogtreat from '../images/dogtreat.png'
 import cowfeed from '../images/cowfeed.png'
 import paper from '../images/paper.png'
 import first from '../images/first.png'
+
 const campaigns = [
   {
     image: cameltreat,
     tag: 'Camel',
-    title: 'This Diwali Help Dog Home Foundation To Save Hundreds Of Accidental And Injured Camels',
+    title: 'This Diwali Help Dog Home Foundation To Save Hundreds Of Accidental And Injured ',
     raised: '120,000',
     remaining: '720,000',
     progress: 90,
@@ -17,7 +18,7 @@ const campaigns = [
   {
     image: cowtreat,
     tag: 'Cow',
-    title: 'This Diwali Help Dog Home Foundation Rescue Thousands Of Accidental And Abused',
+    title: 'This Diwali Help Cow Foundation Rescue Thousands Of Accidental And Abused',
     raised: '120,000',
     remaining: '420,000',
     progress: 90,
@@ -25,7 +26,7 @@ const campaigns = [
   {
     image: dogtreat,
     tag: 'Dog',
-    title: 'This Diwali Help Dog Home Foundation Rescue Thousands Of Accidental And Abused  Dogs',
+    title: 'This Diwali Help Dog Home Foundation Rescue Thousands Of Accidental',
     raised: '120,000',
     remaining: '420,000',
     progress: 90,
@@ -46,34 +47,45 @@ const campaigns = [
     remaining: '420,000',
     progress: 90,
   },
+   {
+    image: cowtreat,
+    tag: 'Cow',
+    title: 'This Diwali Help Cow Foundation Rescue Thousands Of Accidental And Abused',
+    raised: '120,000',
+    remaining: '420,000',
+    progress: 90,
+  },
 ]
 
 export function Card() {
   const scrollRef = useRef(null)
 
-  const scrollLeft = () => {
+ const scrollLeft = () => {
+  if (scrollRef.current) {
     scrollRef.current.scrollBy({
       left: -300,
       behavior: 'smooth',
     })
   }
+}
 
-  const scrollRight = () => {
+const scrollRight = () => {
+  if (scrollRef.current) {
     scrollRef.current.scrollBy({
-      left: 300,
+      left: scrollRef.current.offsetWidth,
       behavior: 'smooth',
     })
   }
-
+}
   return (
-    <section className="relative overflow-hidden py-14 pt-12">
+    <section id='adopt' className="relative overflow-hidden py-14 pt-12">
       <div className="absolute inset-0 bg-[#2f3278]" />
       <div className="absolute bottom-0 left-0 right-0 h-[48%]" style={{ backgroundImage: `url(${paper})`, backgroundSize: 'cover', backgroundRepeat: 'no-repeat' }} />
-      <div className="pointer-events-none absolute left-30   bottom-24 text-4xl ">
+      <div className="pointer-events-none absolute left-10   bottom-40 text-4xl ">
                 <img src={first} alt="One" className="" />
               </div>
-      <div className="relative z-10 mx-auto max-w-[1280px] px-5 md:px-7">
-        <div className="mb-7 flex items-start justify-between md:mb-8">
+      <div className="relative z-10 mx-auto max-w-[1480px] ">
+        <div className="mb-7 flex  justify-between ">
           <div>
             <p className="text-[2rem] leading-none text-[#e7cc52]">Featured Campaign</p>
             <h2 className="mt-2 text-[3rem] font-semibold leading-none text-white md:text-[3.35rem]">
@@ -82,30 +94,26 @@ export function Card() {
           </div>
 
          <div className="mt-6 flex justify-center md:justify-end gap-3">
-  <button
-    onClick={scrollLeft}
-    className="grid h-11 w-11 place-items-center rounded-full bg-white/12 text-xl text-white transition hover:bg-[#e4c23e]"
-  >
-    ←
-  </button>
+            <button
+              onClick={scrollLeft}
+              className="grid h-11 w-11 place-items-center rounded-full bg-white/12 text-xl text-white transition hover:bg-[#e4c23e]"> ←
+            </button>
 
-  <button
-    onClick={scrollRight}
-    className="grid h-11 w-11 place-items-center rounded-full bg-white/12 text-xl text-white transition hover:bg-[#e4c23e]"
-  >
-    →
-  </button>
-</div>
+            <button
+              onClick={scrollRight}
+              className="grid h-11 w-11 place-items-center rounded-full bg-white/12 text-xl text-white transition hover:bg-[#e4c23e]">→
+            </button>
+          </div>
         </div>
 
-       <div
+     <div
   ref={scrollRef}
-  className="flex gap-4  pb-3 scroll-smooth scrollbar-hide"
+  className="flex gap-4 overflow-x-auto pb-3 scroll-smooth scrollbar-hide"
 >
           {campaigns.map((campaign, index) => (
             <article
               key={`${campaign.title}-${index}`}
-              className="min-w-[292px] max-w-[292px] rounded-2xl bg-white p-2.5 shadow-[0_20px_40px_rgba(16,22,72,0.22)]"
+              className="min-w-[360px] max-w-[360px] min-h-[500px] max-h-[500px] rounded-2xl bg-white p-2.5 shadow-[0_20px_40px_rgba(16,22,72,0.22)]"
             >
               <div className="relative">
                 <img
